@@ -1,6 +1,6 @@
 # Geoportal de Siniestralidad Vial — Zona Metropolitana de Mérida (ZMM)
 
-> **Geoportal interactivo en vivo:** [Abrir Geoportal de Siniestralidad Vial ZMM](https://web-rho-five-37.vercel.app)
+> **Geoportal interactivo en vivo:** [Abrir Geoportal de Siniestralidad Vial ZMM](https://siniestralidad-zmm-merida.vercel.app)
 
 Proyecto de análisis espacial, modelado de riesgo vial, automatización de fichas técnicas y publicación web enfocado en la seguridad vial de la **Zona Metropolitana de Mérida, Yucatán**.
 
